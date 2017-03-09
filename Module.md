@@ -13,4 +13,4 @@ Library: https://datatables.net/<br>
 
 * [Hint(Tooltip)](http://soulbibi.github.io/omnibus/module/tooltip/index.html)<br>
 CSS: http://kushagragour.in/lab/hint/<br>
-유의: [transform속성에 의한 blurry border](http://stackoverflow.com/questions/29543142/css3-transformation-blurry-borders)
+버그: [transform속성에 의한 blurry border](http://stackoverflow.com/questions/29543142/css3-transformation-blurry-borders)
