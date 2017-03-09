@@ -10,5 +10,5 @@ Chrome, Safari 에 적용가능<br>
 Photoshop / CSS 자간 설정 비교<br>
 [참고 url](http://justinmarsan.com/css-letter-spacing-in-photoshop-and-browsers/)
 
-* [Animation Button](http://soulbibi.github.io/omnibus/module/switch_button/index.html)<br>
+* [Animation Switch Button](http://soulbibi.github.io/omnibus/module/switch_button/index.html)<br>
 checkbox 이용한 버튼
